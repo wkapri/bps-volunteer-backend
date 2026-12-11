@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:21:06.175+11:00",
+  "generatedAt": "2026-12-11T23:13:55.222+11:00",
   "timezone": "Australia/Sydney",
   "schemaVersion": 1,
   "canteen": {
@@ -7,27 +7,6 @@
     "title": "Canteen Volunteer Term 4 2026",
     "signupUrl": "https://www.signupgenius.com/go/10C084EACAF2BA0FDC43-66263752-canteen",
     "days": [
-      {
-        "date": "2026-12-11",
-        "weekday": "Friday",
-        "status": "red",
-        "capacity": 4,
-        "filled": 0,
-        "fillPct": 0,
-        "deepLink": "https://www.signupgenius.com/go/10C084EACAF2BA0FDC43-66263752-canteen#/#842709453-date-wrap",
-        "shifts": [
-          {
-            "label": "10am - 12pm",
-            "capacity": 2,
-            "filled": 0
-          },
-          {
-            "label": "12pm - 2pm",
-            "capacity": 2,
-            "filled": 0
-          }
-        ]
-      },
       {
         "date": "2026-12-14",
         "weekday": "Monday",
@@ -94,10 +73,10 @@
       {
         "date": "2026-12-17",
         "weekday": "Thursday",
-        "status": "amber",
+        "status": "green",
         "capacity": 4,
-        "filled": 2,
-        "fillPct": 50,
+        "filled": 3,
+        "fillPct": 75,
         "deepLink": "https://www.signupgenius.com/go/10C084EACAF2BA0FDC43-66263752-canteen#/#842709454-date-wrap",
         "shifts": [
           {
@@ -108,7 +87,7 @@
           {
             "label": "12pm - 2pm",
             "capacity": 2,
-            "filled": 1
+            "filled": 2
           }
         ]
       }
