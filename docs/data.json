@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:13:55.222+11:00",
+  "generatedAt": "2026-12-12T17:02:34.289+11:00",
   "timezone": "Australia/Sydney",
   "schemaVersion": 1,
   "canteen": {
@@ -75,14 +75,14 @@
         "weekday": "Thursday",
         "status": "green",
         "capacity": 4,
-        "filled": 3,
-        "fillPct": 75,
+        "filled": 4,
+        "fillPct": 100,
         "deepLink": "https://www.signupgenius.com/go/10C084EACAF2BA0FDC43-66263752-canteen#/#842709454-date-wrap",
         "shifts": [
           {
             "label": "10am - 12pm",
             "capacity": 2,
-            "filled": 1
+            "filled": 2
           },
           {
             "label": "12pm - 2pm",
