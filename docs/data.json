@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:02:34.289+11:00",
+  "generatedAt": "2026-12-13T09:38:03.043+11:00",
   "timezone": "Australia/Sydney",
   "schemaVersion": 1,
   "canteen": {
@@ -95,25 +95,25 @@
   },
   "events": [
     {
+      "id": 68310892,
+      "title": "Kindy Tea & Tissues 2027",
+      "date": "2027-02-03",
+      "description": null,
+      "imageUrl": "https://www.signupgenius.com/images/theme/23EFDEC23387AC3985B9041F15BDCF08_0.png",
+      "signupUrl": "https://www.signupgenius.com/go/10C084EACAF2BA0FDC43-68310892-kindy",
+      "status": "red",
+      "capacity": 30,
+      "filled": 0,
+      "fillPct": 0,
+      "capacityNote": "Naive sum of slot quantities — may include non-volunteer slots (see DESIGN.md section 10)."
+    },
+    {
       "id": 66296286,
       "title": "Band & Strings roles",
       "date": "2027-11-16",
       "description": null,
       "imageUrl": "https://www.signupgenius.com/images/theme/",
       "signupUrl": "https://www.signupgenius.com/go/10C084EACAF2BA0FDC43-66296286-band",
-      "status": "red",
-      "capacity": 1,
-      "filled": 0,
-      "fillPct": 0,
-      "capacityNote": "Naive sum of slot quantities — may include non-volunteer slots (see DESIGN.md section 10)."
-    },
-    {
-      "id": 66295509,
-      "title": "P&C Executive roles",
-      "date": "2027-11-16",
-      "description": null,
-      "imageUrl": "https://www.signupgenius.com/images/theme/748E0FABAE9EF67536A371A52907D55A_0.png",
-      "signupUrl": "https://www.signupgenius.com/go/10C084EACAF2BA0FDC43-66295509-pcexecutive",
       "status": "red",
       "capacity": 1,
       "filled": 0,
